@@ -1,0 +1,12 @@
+<Project>
+  <!-- Shared metadata for all projects in this repository -->
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Product>SR510 Label</Product>
+    <Authors>litchi-gh</Authors>
+    <Copyright>Copyright (c) 2026 litchi-gh</Copyright>
+    <Description>KING JIM TEPRA PRO SR510 を Windows 11 で使うための非公式ラベル作成アプリ</Description>
+    <RepositoryUrl></RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>

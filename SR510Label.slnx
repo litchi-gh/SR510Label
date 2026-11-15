@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sr510.Core/Sr510.Core.csproj" />
+    <Project Path="src/Sr510.Label/Sr510.Label.csproj" />
+    <Project Path="src/Sr510.Probe/Sr510.Probe.csproj" />
+  </Folder>
+</Solution>
